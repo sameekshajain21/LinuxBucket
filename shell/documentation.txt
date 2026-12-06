@@ -1,0 +1,85 @@
+CONTRIBUTION :
+    Dhairya Bhanderi (2024185) - coding and debugging(executepipecommand())
+    Sameeksha Jain (2024500) - coding and debugging(rest of the program)
+
+
+COMMANDS :
+    >ls
+        lists down all the files in the current working directory.
+    
+    >ls /home
+        display the names of the files and directories within the /home directory.
+    
+    >ls -R
+        it will display the contents of the current directory and its subdirectories, and then continue to list the contents of subdirectories within subdirectories, and so on.
+    
+    >ls -l
+        list the contents of a directory in a detailed or "long" format. It displays information about each file and directory, including permissions, owner, group, file size, modification date, and file/directory name.
+    
+    >echo you should be aware of the plagiarism policy
+        displays the phrase written after the word 'echo' 'you should be aware of the plagiarism policy' in this case.
+    
+    >wc -l fib.c
+        displays the number of lines that are there in fib.c followed by the file name.
+    
+    >wc -c fib.c
+        displays the number of characters in the file named "fib.c" followed by the file name.
+    
+    >grep
+        searches for the specified phrase in the file mentioned and prints the lines containing that phrase on the terminal.
+    
+    >./file
+        runs the mentioned executable file.
+    
+    >sort
+        displays the the content of the mentioned file in a sorted manner on the terminal.
+    
+    >uniq
+        displays the content of the mentioned file after removing the adjacent duplicate lines on the terminal.
+    
+    >cat fib.c | wc -l
+        counts the number of lines in the file fib.c and print the output on the terminal.
+    
+    >cat helloworld.c | grep print | wc -l
+        counts the number of lines in the file "fib.c" that contain the word "print" and prints the output on the terminal.
+    
+    >sort file.txt | uniq
+        it first sorts the mentioned file and then displays its content after removing adjacent duplicate lines on the terminal.
+    
+    >cat
+        simply displays the content of the mentioned file.
+    
+    >history
+        displays the commands entered on the SimpleShell command prompt, process pid, time at which the command was executed and total duration the command took for execution.
+    
+    >runscript
+        runs all the commands line by line written in the inpute file
+
+IMPLEMENTATION:
+     main(): takes each input command, checks what function to be invoked and updates the command count in history
+     excecuteCommand(): runs individual command using execvp()
+     executePipeCommands(): splits the pipe into individual command and invokes executeCommand() for individual command execution
+     displayHistory(): displays the history of commands for current session.s 
+
+
+COMMANDS THAT OUR SIMPLESHELL CAN'T EXECUTE:
+
+1. Commands with Special Characters:
+	Commands with special characters like > for output redirection or & for background execution won't work as expected. The shell
+	doesn't handle these special characters. Eg. ls > output.txt here the ouput of ls won't be redirected to output.txt.
+
+2. Commands requiring interactive input:
+	A command like "sudo" that needs the password to Execute is not supported by our simpleShell. It won't ask the user for password and
+	will not interact with User.
+
+3. Background command with &:
+	In our simpleShell, if the command is like "sleep 10 &", it will not work properly instead it will wait for background process to be
+	over and then just ask for another prompt. it will most likely just wait 
+	
+4. cd Command
+	In our simpleShell, cd command for directory traversal will not work. It will show command not found exception instead.
+	
+	
+GITHUB REPOSITORY LINK: 
+
+    https://github.com/sameekshajain21/Simple_Shell.git
