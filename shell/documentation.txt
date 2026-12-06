@@ -1,6 +1,4 @@
-CONTRIBUTION :
-    Dhairya Bhanderi (2024185) - coding and debugging(executepipecommand())
-    Sameeksha Jain (2024500) - coding and debugging(rest of the program)
+
 
 
 COMMANDS :
