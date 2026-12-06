@@ -1,9 +1,5 @@
 SimpleMultithreader: Using Multithreading with Ease
 
-CONTRIBUTION :
-    Sameeksha Jain (2024500) - coding and debugging
-    Dhairya Bhanderi (2024185) - coding and debugging
-
 INTRODUCTION :
     The simple-multithreader.h header file is designed to simplify the implementation of multithreading using Pthreads and C++11 lambda expressions. This assignment aims to forego the complexities of Pthread-based method of parallelizing the code, offering a convenient interface for parallelizing code.
 
